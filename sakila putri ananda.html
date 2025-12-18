@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Dom-Sakila Putri Ananda</title>
+</head>
+<body>
+    <h1 id="judul">Belajar Dom</h1>
+    <h1 id="dunia">Selamat datang&#x1F60E;</h1>
+
+   
+        <input type="color" id="inputWarna">
+
+    <button onclick="ubah()">klik disini</button>
+    <script>
+        // --- Modifikasi Saat Halaman Dimuat (Initial DOM Manipulation) ---
+        // Mengubah teks dan warna H1 dengan ID "judul" saat halaman pertama kali dimuat
+        document.getElementById("judul").innerHTML = "Hallo, Guys! &#x1F917;";
+        document.getElementById("judul").style.color = "#c36cc4";
+        document.getElementById("judul").style.backgroundColor ="pink"
+
+         function ubah() {
+
+            const colors = ["#7c6cc4", "#a3c46c", "#b96cc4", "#73c46c", "yellow", "#c46ca4", "pink"];
+            const randomIndex = Math.floor(Math.random() * colors.length);
+            const randomColor = colors[randomIndex];
+            const selectedColor = document.getElementById("inputWarna").value;
+
+
+            document.getElementById("dunia").innerText = "warna ini bisa berubah";
+            document.getElementById("dunia").style.color = randomColor; 
+            document.getElementById("dunia").style.backgroundColor = selectedColor;
+            document.getElementById("judul").style.color = "red";
+        }
+    </script>
+</body>
+</html>
